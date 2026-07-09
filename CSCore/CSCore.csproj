@@ -112,14 +112,17 @@
     <AssemblyOriginatorKeyFile>cscore.snk</AssemblyOriginatorKeyFile>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="Microsoft.Bcl.Numerics, Version=11.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.Numerics.11.0.0-preview.5.26302.115\lib\net462\Microsoft.Bcl.Numerics.dll</HintPath>
+    </Reference>
     <Reference Include="Microsoft.Win32.Primitives, Version=4.0.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
       <HintPath>..\packages\Microsoft.Win32.Primitives.4.3.0\lib\net46\Microsoft.Win32.Primitives.dll</HintPath>
     </Reference>
     <Reference Include="NLayer, Version=1.14.0.0, Culture=neutral, processorArchitecture=MSIL">
       <HintPath>..\packages\NLayer.1.14.0\lib\netstandard1.3\NLayer.dll</HintPath>
     </Reference>
-    <Reference Include="NVorbis, Version=0.10.4.1, Culture=neutral, processorArchitecture=MSIL">
-      <HintPath>..\packages\YellowDogMan.NVorbis.0.10.4.1-ydm-0.1.1\lib\net462\NVorbis.dll</HintPath>
+    <Reference Include="NVorbis, Version=1.0.0.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\NVorbis.1.0.0-alpha.2\lib\netstandard2.0\NVorbis.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.AppContext, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
